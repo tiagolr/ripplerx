@@ -119,7 +119,7 @@ For more details and a list of players, also check this section of the [Surge tu
 git clone --recurse-submodules https://github.com/tiagolr/ripplerx.git
 
 # windows
-cmake -G "Visual Studio 17 2022" -DCMAKE_BUILD_TYPE=Release -S . -B ./build
+cmake -G "Visual Studio 18 2026" -S . -B ./build
 
 # linux
 sudo apt update
